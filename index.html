@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7fc">
+  <meta name="description" content="Университет кампусында жоғалған және табылған заттар туралы хабарландырулар.">
+
+  <title>FindIt — Lost &amp; Found</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+  <script type="module" src="cloud.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#home">
+        <span class="logo" data-icon="pin" aria-hidden="true"></span>
+        <span>FindIt<small>LOST &amp; FOUND</small></span>
+      </a>
+
+      <nav aria-label="Басты мәзір">
+        <a href="#home">Басты бет</a>
+        <a href="#lost">Жоғалған заттар</a>
+        <a href="#found">Табылған заттар</a>
+        <a href="#mine">Менің хабарландыруларым</a>
+        <a href="#messages">Хаттар</a>
+        <a href="#account">Аккаунт</a>
+      </nav>
+
+      <a class="button primary top-add" href="#add">
+        <span data-icon="plus" aria-hidden="true"></span>
+        <span>Хабарландыру қосу</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    <noscript>Сайтты пайдалану үшін браузерде JavaScript қосыңыз.</noscript>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#home">
+        <span class="logo" data-icon="pin" aria-hidden="true"></span>
+        FindIt
+      </a>
+      <span>Кампустағы жоғалған және табылған заттар</span>
+    </div>
+  </footer>
+
+  <dialog id="detail">
+    <div class="dialog-inner">
+      <button type="button" class="close" aria-label="Жабу" data-icon="close"></button>
+      <div id="detail-content"></div>
+    </div>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+</body>
+</html>
